@@ -1,0 +1,357 @@
+.prep {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.prep-football {
+  background:
+    radial-gradient(ellipse 700px 400px at 0% 0%, #e6f7ec 0%, transparent 70%),
+    linear-gradient(180deg, #f6fcf8 0%, #f2faf5 100%);
+}
+
+.prep-makeup {
+  background:
+    radial-gradient(ellipse 700px 400px at 0% 0%, #fdeef4 0%, transparent 70%),
+    linear-gradient(180deg, #fffafb 0%, #fff6f9 100%);
+}
+
+.prep-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.prep-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.prep-breadcrumb {
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8a7e8a;
+  margin-bottom: 4px;
+}
+
+.prep-title {
+  font-family: 'Baloo 2', 'Nunito', sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  line-height: 1;
+  font-weight: 800;
+  color: #2f2733;
+}
+
+.prep-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.prep-hero-card {
+  background: #fff;
+  border: 1px solid #eadfe6;
+  border-radius: 28px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 20px;
+}
+
+.prep-hero-visual {
+  background: linear-gradient(180deg, #fbf7f9 0%, #f6f3f5 100%);
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 22px;
+  border: 1px solid #f0e8ec;
+  min-height: 260px;
+}
+
+.prep-football .prep-hero-visual {
+  background: linear-gradient(180deg, #edf8f1 0%, #e6f4eb 100%);
+  border-color: #d7eadf;
+}
+
+.prep-makeup .prep-hero-visual {
+  background: linear-gradient(180deg, #fdf3f7 0%, #fbeef3 100%);
+  border-color: #f2dce7;
+}
+
+.prep-mini-svg {
+  width: min(260px, 100%);
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 8px 18px rgba(42,34,48,0.1));
+}
+
+.prep-kicker {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #7a6d7a;
+  margin-bottom: 10px;
+}
+
+.prep-football .prep-kicker { color: #4e8f6a; }
+.prep-makeup .prep-kicker { color: #c46891; }
+
+.prep-hero-title {
+  font-family: 'Baloo 2', 'Nunito', sans-serif;
+  font-size: 1.9rem;
+  line-height: 1.15;
+  font-weight: 800;
+  color: #2f2733;
+  margin-bottom: 12px;
+}
+
+.prep-hero-desc {
+  color: #6f6578;
+  line-height: 1.75;
+  font-size: 0.98rem;
+  margin-bottom: 20px;
+}
+
+.prep-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.prep-meta-row .pill {
+  background: #faf7f9;
+}
+
+.prep-difficulty {
+  padding: 8px 0;
+}
+
+.prep-section-kicker {
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8a7e8a;
+  margin-bottom: 8px;
+}
+
+.prep-section-title {
+  font-family: 'Baloo 2', 'Nunito', sans-serif;
+  font-size: 2rem;
+  line-height: 1.1;
+  font-weight: 800;
+  color: #2f2733;
+  margin-bottom: 22px;
+}
+
+.difficulty-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.difficulty-card {
+  background: #fff;
+  border: 2px solid #ece3e8;
+  border-radius: 22px;
+  padding: 20px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(42,34,48,0.04);
+  transition: all var(--transition);
+  min-height: 210px;
+}
+
+.difficulty-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(42,34,48,0.09);
+}
+
+.difficulty-card.selected {
+  border-color: #eb95b8;
+  background: linear-gradient(180deg, #fffafd 0%, #fff5f9 100%);
+  box-shadow: 0 8px 24px rgba(232, 106, 153, 0.14);
+}
+
+.prep-football .difficulty-card.selected {
+  border-color: #7fcba3;
+  background: linear-gradient(180deg, #f8fdf9 0%, #f2faf5 100%);
+  box-shadow: 0 8px 24px rgba(63, 168, 106, 0.14);
+}
+
+.difficulty-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.difficulty-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: #f9f1f5;
+  color: #c96a93;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prep-football .difficulty-icon {
+  background: #eef8f2;
+  color: #4a9b6c;
+}
+
+.difficulty-radio {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid #d9ccd3;
+  background: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition);
+}
+
+.difficulty-card.selected .difficulty-radio {
+  border-color: #e57ba8;
+}
+
+.prep-football .difficulty-card.selected .difficulty-radio {
+  border-color: #5ab887;
+}
+
+.difficulty-radio-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #e57ba8;
+  transform: scale(0);
+  transition: transform var(--transition);
+}
+
+.prep-football .difficulty-radio-dot {
+  background: #4caf7d;
+}
+
+.difficulty-card.selected .difficulty-radio-dot {
+  transform: scale(1);
+}
+
+.difficulty-name {
+  font-family: 'Baloo 2', 'Nunito', sans-serif;
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #2f2733;
+  margin-bottom: 4px;
+}
+
+.difficulty-desc {
+  color: #6f6578;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 14px;
+  min-height: 40px;
+}
+
+.difficulty-details {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.difficulty-details li {
+  font-size: 0.82rem;
+  color: #6a6270;
+  line-height: 1.5;
+  padding-left: 14px;
+  position: relative;
+}
+
+.difficulty-details li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #e6a6c2;
+}
+
+.prep-football .difficulty-details li::before {
+  background: #8dcbab;
+}
+
+.prep-actions {
+  margin-top: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-top: 24px;
+  border-top: 1px solid #eadfe6;
+}
+
+.prep-start-btn {
+  min-width: 260px;
+}
+
+@media (max-width: 1020px) {
+  .prep-layout {
+    grid-template-columns: 1fr;
+  }
+  .prep-hero-card {
+    position: static;
+    display: grid;
+    grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+    gap: 24px;
+    align-items: center;
+  }
+  .prep-hero-visual {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 800px) {
+  .difficulty-grid {
+    grid-template-columns: 1fr;
+  }
+  .difficulty-card {
+    min-height: auto;
+  }
+  .difficulty-desc {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .prep {
+    padding: 16px;
+  }
+  .prep-hero-card {
+    grid-template-columns: 1fr;
+  }
+  .prep-hero-visual {
+    min-height: 200px;
+  }
+  .prep-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+  .prep-actions .btn {
+    width: 100%;
+  }
+  .prep-start-btn {
+    min-width: 0;
+  }
+}
